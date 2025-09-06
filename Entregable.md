@@ -5,8 +5,9 @@ A continuación se presentan los entregables principales del proyecto **ComercIA
 ---
 
 ## 1️⃣ Logo equipo
+<img width="862" height="433" alt="ComercIA_logo" src="https://github.com/user-attachments/assets/a875c10a-e407-4318-9ab8-89b71c91a19a" />
 
-![Logo del equipo](./logo-equipo.png)
+
 
 
 
