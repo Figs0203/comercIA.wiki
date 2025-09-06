@@ -38,7 +38,9 @@ A continuación se presentan los entregables principales del proyecto **ComercIA
 
 ## 3️⃣ Diagrama de clases
 
-![Diagrama de clases](./diagrama-clases.png)
+![Diagrama de clases](./diagrama-
+<img width="1760" height="1360" alt="Clase UML comercIA" src="https://github.com/user-attachments/assets/8ee1cacf-54a2-47c4-9509-af48c5dda377" />
+clases.png)
 
 
 
