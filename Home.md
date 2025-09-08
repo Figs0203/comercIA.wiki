@@ -22,6 +22,8 @@ ComercIA representa un ejemplo práctico de cómo la **IA y la integración con 
 - [📑 Entregable](./Entregable)  
 - [🎨 Guía de estilo de programación](./Guía-de-estilo-de-programación)  
 - [⚙️ Reglas de programación](./Reglas-de-programación)  
+- [✨ Funcionalidades interesantes](./Funcionalidades-interesantes)  
+- [🖼️ Pantallazos](./Pantallazos)  
 
 ---
 
