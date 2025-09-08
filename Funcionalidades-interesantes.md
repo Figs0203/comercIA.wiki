@@ -1,7 +1,3 @@
-Voy a ubicar las funciones clave y sus líneas de inicio para citar exactamente dónde empieza cada implementación en la wiki. Luego te entrego el texto en Markdown listo para pegar.
-
-[3 tools called]
-
 ### Funcionalidades interesantes
 
 - **Ingesta desde X (Twitter)**
