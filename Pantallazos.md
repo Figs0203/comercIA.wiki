@@ -1,0 +1,1 @@
+# Imágenes de secciones importantes de la aplicación:
