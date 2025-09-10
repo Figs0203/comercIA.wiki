@@ -45,7 +45,7 @@ A continuación se presentan los entregables principales del proyecto **ComercIA
 ---
 
 ## 4️⃣ Diagrama de arquitectura
+<img width="787" height="531" alt="image" src="https://github.com/user-attachments/assets/55edf635-8bb3-4d46-84ff-61d82b84551e" />
 
-![Diagrama de arquitectura](./diagrama-arquitectura.png)
 
 
